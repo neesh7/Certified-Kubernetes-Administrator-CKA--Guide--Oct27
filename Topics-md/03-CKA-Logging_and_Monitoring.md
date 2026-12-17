@@ -1,13 +1,12 @@
 # Logging and Monitoring
 
-| **Topic**                                  | **Duration** |
-|--------------------------------------------|--------------|
-| Section Introduction                       | 00:36        |
-| Monitor Cluster Components                 | 03:58        |
-| Practice Test Monitor Cluster Components   |              |
-| Solution: Monitor Cluster Components       | 03:26        |
-| Managing Application Logs                  | 02:16        |
-| Practice Test Managing Application Logs    |              |
-| Solution: Logging (Optional)               | 02:09        |
-| Download Presentation Deck                 |              |
-#### Total required time 15m
+| **Topic**                                     | **Duration** |
+|-----------------------------------------------|--------------|
+| Logging and Monitoring - Section Introduction | 00:29        |
+| Monitoring Cluster Components                 | 03:50        |
+| Lab: Monitoring Cluster Components            |              |
+| Lab Solution: Monitor Cluster Components      | 05:06        |
+| Managing Application Logs                     | 02:16        |
+| Lab: Managing Application Logs                |              |
+| Lab Solution: Logging : (Optional)            | 04:03        |
+#### Total required time 16m

@@ -1,51 +1,52 @@
 # Security
 
-| **Topic**                                        | **Duration** |
-|--------------------------------------------------|--------------|
-| Section Introduction                             | 02:15        |
-| Kubernetes Security Primitives                   | 03:18        |
-| Authentication                                   | 05:34        |
-| Article on Setting up Basic Authentication       |              |
-| TLS Introduction                                 | 01:29        |
-| TLS Basics                                       | 20:03        |
-| TLS in Kubernetes                                | 07:48        |
-| TLS in Kubernetes - Certificate Creation         | 10:55        |
-| View Certificate Details                         | 04:31        |
-| Certificate Health Check Spreadsheet             |              |
-| Practice Test View Certificate Details           |              |
-| Solution - View Certification Details            | 21:29        |
-| Certificates API                                 | 06:07        |
-| Practice Test Certificates API                   |              |
-| Solution - Certificates API                      | 07:37        |
-| KubeConfig                                       | 08:32        |
-| Practice Test KubeConfig                         |              |
-| Solution - KubeConfig                            | 08:08        |
-| API Groups                                       | 05:52        |
-| Authorization                                    | 07:30        |
-| Role Based Access Controls                       | 04:28        |
-| Practice Test Role Based Access Controls         |              |
-| Solution - Role Based Access Controls            | 13:37        |
-| Cluster Roles                                    | 04:33        |
-| Practice Test Cluster Roles                      |              |
-| Solution - Cluster Roles                         | 11:13        |
-| Service Accounts                                 | 14:34        |
-| Practice Test Service Accounts                   |              |
-| Solution - Service Accounts                      | 08:04        |
-| Image Security                                   | 04:43        |
-| Practice Test Image Security                     |              |
-| Solution - Image Security                        | 06:53        |
-| Pre-requisite - Security in Docker               | 05:37        |
-| Security Contexts                                | 01:52        |
-| Practice Test Security Contexts                  |              |
-| Solution - Security Contexts                     | 06:12        |
-| Network Policies                                 | 07:51        |
-| Developing Network Policies                      | 11:35        |
-| Practice Test Network Policies                   |              |
-| Solution - Network Policies (optional)           | 12:17        |
-| Kubectx and Kubens – Command Line Utilities      |              |
-| Download Presentation Deck                       |              |
-| 🆕 Custom Resource Definition (CRD) (2025 Updates) | 11:00    |
-| 🆕 Custom Controllers (2025 Updates)              | 03:57    |
-| 🆕 Operator Framework (2025 Updates)              | 03:00    |
+| **Topic**                                         | **Duration** |
+|---------------------------------------------------|--------------|
+| Security - Section Introduction                   | 02:15        |
+| Kubernetes Security Primitives                    | 03:18        |
+| Authentication                                    | 05:34        |
+| TLS Introduction                                  | 01:29        |
+| TLS Basics                                        | 20:03        |
+| TLS in Kubernetes                                 | 07:48        |
+| TLS in Kubernetes - Certificate Creation          | 10:55        |
+| View Certificate Details                          | 04:31        |
+| Certificate Health Check Spreadsheet              |              |
+| Lab: View Certificate Details                     |              |
+| Lab Solution: View Certification Details          | 14:21        |
+| Certificates API                                  | 06:07        |
+| Lab: Certificates API                             |              |
+| Lab Solution: Certificates API                    | 06:27        |
+| KubeConfig                                        | 08:32        |
+| Lab: KubeConfig                                   |              |
+| Lab Solution: KubeConfig                          | 08:02        |
+| API Groups                                        | 05:52        |
+| Authorization                                     | 07:30        |
+| Role-Based Access Controls                        | 04:24        |
+| Lab: Role-Based Access Controls                   |              |
+| Lab: Role-Based Access Controls                   | 10:58        |
+| Cluster Roles                                     | 04:33        |
+| Lab: Cluster Roles                                |              |
+| Lab Solution: Cluster Roles                       | 08:32        |
+| Service Accounts                                  | 08:27        |
+| Lab: Service Accounts                             |              |
+| Lab Solution: Service Accounts                    | 09:37        |
+| Image Security                                    | 04:43        |
+| Lab: Image Security                               |              |
+| Lab Solution: Image Security                      | 07:48        |
+| Prerequisite - Security in Docker                 | 05:33        |
+| Security Contexts                                 | 01:52        |
+| Lab: Security Contexts                            |              |
+| Lab Solution: Security Contexts                   | 08:28        |
+| Network Policies                                  | 08:25        |
+| Developing Network Policies                       | 10:55        |
+| Lab: Network Policies                             |              |
+| Lab Solution: Network Policies (optional)         | 14:00        |
+| Kubectx and Kubens – Command line Utilities       |              |
+| 🆕 (2025 Updates) Custom Resource Definition (CRD) | 11:01        |
+| 🆕 Lab: Custom Resource Definition (2025 Updates)  |              |
+| Lab Solution: Custom Resource Definition          | 08:51        |
+| 🆕 (2025 Updates) Custom Controllers               | 03:57        |
+| 🆕 (2025 Updates) Operator Framework               | 03:00        |
+| Optional Resource: External Secrets Operator      |              |
 
-#### Total Duration: 3h 45m
+#### Total Duration: 4h 08m
